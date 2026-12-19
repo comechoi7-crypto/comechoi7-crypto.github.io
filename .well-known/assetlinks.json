@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.comechoi7_crypto.mindlog",
+        "sha256_cert_fingerprints": ["E2:A4:CE:9C:0F:23:24:79:3D:25:51:DF:3E:D4:6A:9D:75:9B:62:3A:B6:32:54:19:AF:63:93:F7:7D:60:5A:03"]
+      }
+    }]
