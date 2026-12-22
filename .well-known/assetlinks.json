@@ -8,7 +8,9 @@
       "package_name": "io.github.comechoi7_crypto.mindlog",
       "sha256_cert_fingerprints": [
         "58:09:8C:A4:FF:8D:66:35:63:80:1A:95:EB:7A:7E:C4:EF:02:05:EC:44:70:9B:0F:72:04:6F:A9:64:F4:2D:7E",
-        "3B:19:AD:88:35:67:94:1C:9F:2F:1B:7E:45:13:62:A8:C9:9C:CF:1B:3E:5A:9F:D3:E9:E9:FC:D2:4E:8B:3C:66"
+        "3B:19:AD:88:35:67:94:1C:9F:2F:1B:7E:45:13:62:A8:C9:9C:CF:1B:3E:5A:9F:D3:E9:E9:FC:D2:4E:8B:3C:66",
+        "63:43:98:3B:18:0D:59:AC:11:80:43:FB:43:9B:F7:8E:45:A6:17:AB:02:CC:06:C9:9D:8B:D2:14:E3:B4:67:AE",
+        "CC:AB:03:A2:73:F3:0C:30:17:D0:78:D4:2B:32:8A:67:21:C6:21:CF:20:11:2F:71:3C:AE:83:B8:13:54:BF:7A"
       ]
     }
   }
